@@ -1,0 +1,1 @@
+Collabhub is a platform like roketchat/slack.
